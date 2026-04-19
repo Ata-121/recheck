@@ -1,1 +1,2 @@
-It was my first version of the git.
+It was my first version of the git. 
+Now I am working on the alien-plot branch and revieving what so far I have learned.
